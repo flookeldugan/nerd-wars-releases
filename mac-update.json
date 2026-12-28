@@ -1,8 +1,8 @@
 {
     "AppleSilicon":  {
-                         "version":  "1.8.131",
-                         "size":  1186270827,
-                         "unpacked":  4118484784,
-                         "sha256":  "12d76178a40d7e0ba023f85cc409790a53baf7e46e412cf5883862f97b8e90b3"
+                         "version":  "1.8.132",
+                         "size":  1186327410,
+                         "unpacked":  4118615354,
+                         "sha256":  "2c31ae0ed84759a000375857fb8eecd555db6a2f2553f0a8e4237169576febb3"
                      }
 }
